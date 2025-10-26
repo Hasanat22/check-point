@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Day To Do Web</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <aside>
+        <h1>My Day Web</h1>
+        <ul>
+          <div class="myday">
+            <li>
+              <button>
+                <div class="My Day">
+                  <img src="Icon (9).png" alt="notes" />
+                  <span>My Day</span>
+                </div>
+              </button>
+            </li>
+          </div>
+
+          <div class="important">
+            <li>
+              <button>
+                <div class="important">
+                  <img src="Icon (10).png" alt="" />
+                  <span>Important</span>
+                </div>
+              </button>
+            </li>
+          </div>
+
+          <div class="planned">
+            <li>
+              <button>
+                <div class="Planned">
+                  <img src="day.png" alt="" />
+                  <span>Planned</span>
+                </div>
+              </button>
+            </li>
+          </div>
+
+          <div class="all-tasks">
+            <li>
+              <button>
+                <div class="All-Tasks">
+                  <img src="Icon (12).png" alt="" />
+                  <span>All Tasks</span>
+                </div>
+              </button>
+            </li>
+          </div>
+        </ul>
+      </aside>
+      <main>
+        <nav>
+          <div class="search1">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" placeholder="Search Your Tasks ..." />
+          </div>
+
+          <div class="top-bar">
+            <div class="nav-icons">
+              <i class="fa-solid fa-bell"></i>
+              <i class="fa-solid fa-moon"></i>
+            </div>
+          </div>
+        </nav>
+
+        <section id="myday-section" class="content active">
+          <div class="my-day-task">
+            <div class="top">
+              <img src="sun.png" alt="" class="sun-icon" />
+              <div>
+                <h1>My day</h1>
+                <p>Thursday, October 16</p>
+              </div>
+            </div>
+            <button class="add-task">Add Task</button>
+          </div>
+
+          <div class="empty-state">
+            <img src="sun-icon.png" alt="sun" class="empty-icon" />
+            <p>No tasks for today</p>
+            <p>Add tasks to plan your day</p>
+          </div>
+        </section>
+
+        <section id="important-section" class="content">
+          <div class="important-header">
+            <h2>Important Tasks ⭐</h2>
+            <button class="add-task">Add Task</button>
+          </div>
+          <div id="progress">
+            <h4>Progress</h4>
+            <p>0to5 completed</p>
+          </div>
+          <div class="task" data-category="work" data-date="2025-10-06">
+            <div class="task-header">
+              <input type="checkbox" id="t1" />
+              <label for="t1">Design new landing page</label>
+              <img src="star.png" alt="star" class="star" />
+            </div>
+            <div class="details"><span class="work">Work</span> • Oct 6</div>
+          </div>
+
+          <div class="task" data-category="personal" data-date="2025-10-07">
+            <div class="task-header">
+              <input type="checkbox" id="t2" />
+              <label for="t2">Buy groceries</label>
+              <img src="star.png" alt="star" class="star" />
+            </div>
+            <div class="details">
+              <span class="personal">Personal</span> • Oct 7
+            </div>
+          </div>
+
+          <div class="task" data-category="work" data-date="2025-10-16">
+            <div class="task-header">
+              <input type="checkbox" id="t3" />
+              <label for="t3">Client meeting preparation</label>
+              <img src="star.png" alt="star" class="star" />
+            </div>
+            <div class="details"><span class="work">Work</span> • Today</div>
+          </div>
+
+          <div class="task" data-category="personal" data-date="2025-10-10">
+            <div class="task-header">
+              <input type="checkbox" id="t4" />
+              <label for="t4">Plan weekend trip</label>
+              <img src="star.png" alt="star" class="star" />
+            </div>
+            <div class="details">
+              <span class="personal">Personal</span> • Oct 10
+            </div>
+          </div>
+        </section>
+
+        <section id="planned-section" class="content">
+          <div class="planned-header">
+            <img src="planned.png" alt="planned" />
+            <div class="text">
+              <h2>Planned</h2>
+              <p>9 tasks</p>
+            </div>
+            <button class="add-task">Add Task</button>
+          </div>
+
+          <div class="planned-group" id="overdue" data-date="2025-10-06">
+            <h3>Overdue</h3>
+            <input type="number" value="0" readonly />
+            <div class="task" data-category="work" data-date="2025-10-06">
+              <div class="task-header">
+                <input type="checkbox" id="p1" />
+                <label for="p1">Design new landing page</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="work">Work</span> <img src="day.png" alt="" /><span
+                  class="oct6"
+                  >Oct 6</span
+                >
+              </div>
+            </div>
+            <div class="task" data-category="work" data-date="2025-10-06">
+              <div class="task-header">
+                <input type="checkbox" id="p5" />
+                <label for="p5">Fix critical bug in production</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="work">Work</span> <img src="day.png" alt="" /><span
+                  class="oct6"
+                >
+                  Oct 6</span
+                >
+              </div>
+            </div>
+            <div class="task" data-category="personal" data-date="2025-10-06">
+              <div class="task-header">
+                <input type="checkbox" id="p2" />
+                <label for="p2">Buy groceries</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="personal">Personal</span>
+                <img src="day.png" alt="" />
+                <span class="oct6"> Oct 6</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="planned-group" id="today" data-date="2025-10-16">
+            <h3>To day</h3>
+            <input type="number" value="0" readonly />
+            <div class="task" data-category="work" data-date="2025-10-16">
+              <div class="task-header">
+                <input type="checkbox" id="p3" />
+                <label for="p3">Client meeting preparation</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="work">Work</span> <img src="day.png" alt="" /><span
+                  class="today"
+                  >Today</span
+                >
+              </div>
+            </div>
+
+            <div class="task" data-category="work" data-date="2025-10-16">
+              <div class="task-header">
+                <input type="checkbox" id="p4" />
+                <label for="p4">Front end compus</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="work">Work</span>
+                <img src="day.png" alt="day" /><span class="today">Today</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="planned-group" id="Tomorrow" data-date="2025-10-08">
+            <h3>Tomorrow</h3>
+            <input type="number" value="0" readonly />
+            <div class="task" data-category="work" data-date="2025-10-08">
+              <div class="task-header">
+                <input type="checkbox" id="p6" />
+                <label for="p6">Review pull request</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="work">Work</span>
+                <img src="day.png" alt="day" /><span class="oct8">8 oct</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="planned-group" id="thisday" data-date="2025-10-12">
+            <h3>This day</h3>
+            <input type="number" value="0" readonly />
+            <div class="task" data-category="work" data-date="2025-10-12">
+              <div class="task-header">
+                <input type="checkbox" id="p7" />
+                <label for="p7">Update ducumentaion</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="work">Work</span>
+                <img src="day.png" alt="day" /><span class="oct12">12 oct</span>
+              </div>
+            </div>
+
+            <div class="task" data-category="personal" data-date="2025-10-09">
+              <div class="task-header">
+                <input type="checkbox" id="p8" />
+                <label for="p8">Schedule dentist appointment</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="personal">Personal</span>
+                <img src="day.png" alt="day" /><span class="oct9">9 oct</span>
+              </div>
+            </div>
+
+            <div class="task" data-category="personal" data-date="2025-10-10">
+              <div class="task-header">
+                <input type="checkbox" id="p9" />
+                <label for="p9">Plan weekend trip</label>
+                <img src="star.png" alt="star" class="star" />
+              </div>
+              <div class="details">
+                <span class="personal">Personal</span>
+                <img src="day.png" alt="day" /><span class="oct10">10 oct</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="alltasks-section" class="content">
+          <div class="alltasks-header">
+            <div class="alltasks">
+              <img src="planned.png" alt="planned" />
+              <div class="text">
+                <h2>All Tasks</h2>
+                <p class="all-tasks-summary">11 total. 2 completed</p>
+              </div>
+              <button class="add-task">Add Task</button>
+            </div>
+            <div class="btns">
+              <button class="btn all-btn active-filter">All</button>
+              <button class="btn work-btn">Work</button>
+              <button class="btn personal-btn">Personal</button>
+            </div>
+          </div>
+
+          <div class="all-tasks-content">
+            <div class="work-group task-group">
+              <div class="text">
+                <h4>Work</h4>
+                <input type="number" readonly />
+              </div>
+            </div>
+            <div class="personal-group task-group">
+              <div class="text">
+                <h4>Personal</h4>
+                <input type="number" readonly />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <div class="popup-overlay">
+          <div class="add-task-container">
+            <div class="header">
+              <h2>Add New Task</h2>
+              <button class="close-button">&times;</button>
+            </div>
+
+            <p class="subtitle">
+              Create a new task with details like priority, tags, and due date
+            </p>
+
+            <form>
+              <div>
+                <label for="task-title"
+                  >Title <span class="required">*</span></label
+                >
+                <input
+                  type="text"
+                  id="task-title"
+                  placeholder="What do you want to do?"
+                />
+                <small class="hint"
+                  >Press Enter to add, Shift+Enter to add and stay open</small
+                >
+              </div>
+
+              <div>
+                <label for="task-description">Description</label>
+                <textarea
+                  id="task-description"
+                  placeholder="Add more details..."
+                ></textarea>
+              </div>
+
+              <div>
+                <label for="due-date">Due Date</label>
+                <div class="date-input-wrapper">
+                  <input type="text" id="due-date" placeholder="mm/dd/yyyy" />
+                  <span>📅</span>
+                </div>
+                <small class="hint"
+                  >Pick a date or choose Today / Tomorrow</small
+                >
+              </div>
+
+              <div class="priority-options-label">
+                <label>Priority</label>
+                <div class="priority-options">
+                  <button
+                    type="button"
+                    class="priority-btn"
+                    data-priority="low"
+                  >
+                    Low
+                  </button>
+                  <button
+                    type="button"
+                    class="priority-btn selected"
+                    data-priority="medium"
+                  >
+                    Medium
+                  </button>
+                  <button
+                    type="button"
+                    class="priority-btn"
+                    data-priority="high"
+                  >
+                    High
+                  </button>
+                </div>
+              </div>
+
+              <div>
+                <label for="task-tags">Tags</label>
+                <input type="text" id="task-tags" placeholder="Add tags..." />
+                <small class="hint">Press Enter to add tag. Max 6 tags.</small>
+              </div>
+
+              <div>
+                <label for="task-status">Status</label>
+                <select id="task-status">
+                  <option value="to-do">To Do</option>
+                  <option value="in-progress">In Progress</option>
+                  <option value="done">Done</option>
+                </select>
+              </div>
+
+              <div class="form-actions">
+                <button type="button" class="cancel-button">Cancel</button>
+                <button type="button" class="add-task-button">Add Task</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
